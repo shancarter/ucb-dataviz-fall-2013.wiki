@@ -16,3 +16,18 @@ Setting up Github pages. Shan only.
 ###13: 21-Nov: Project help
 ###14: 5-Dec: Project help
 ###15: 12-Dec: Presentations
+
+##Ideas
+
+###One dataset, three ways
+Take a familiar dataset and visualize it three different ways: a map and a couple of charts. When to use a map, when not to, and when to combine the two. Elections?
+
+###Add a slider to it!
+Take a multi-dimensional dataset and visualize it with a slider, then do one where you don't need a slider. For instance, could do one map, then add a slider, then do small multiples, then possibly just a line chart. Always an instinct to add a slider for time-based datasets, but that is wrong. Maybe talk about how the best interaction is no interaction.
+
+###Inventing chart forms
+I'd like to come up with something where we do weird experiments with custom chart forms. To show how and why you might need to experiment with crazy ideas. (Basically, in service of what you want to communicate)
+
+###Art and design of dataviz
+Not just aesthetics, but how to make good design decisions to aid comprehension. What is the payoff in making things look cool? What's the tradeoff? How do you make it not look like ass? How do you make it approachable?
+
