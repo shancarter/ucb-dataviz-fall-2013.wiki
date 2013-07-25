@@ -2,7 +2,7 @@
 ###1: 29-Aug: Introductions
 This class will be only 30 mins long, with just Shan. Just introductions, overview of class, etc.
 ###2: 5-Sep: Internet sausage making basics, examples of data journalism
-Setting up Github pages.
+Setting up Github pages. Shan only.
 ###3: 12-Sep: An introduction to mapping
 ###4: 19-Sep: Introduction to Excel and asking data questions
 ###5: 26-Sep: More Excel practice
