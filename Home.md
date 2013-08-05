@@ -31,3 +31,6 @@ I'd like to come up with something where we do weird experiments with custom cha
 ###Art and design of dataviz
 Not just aesthetics, but how to make good design decisions to aid comprehension. What is the payoff in making things look cool? What's the tradeoff? How do you make it not look like ass? How do you make it approachable?
 
+###California almanac
+Show where to download public data about California and do some detailed mapping. Maybe do block-level demographic choropleth maps?
+
