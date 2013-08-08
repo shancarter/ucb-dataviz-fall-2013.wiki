@@ -17,6 +17,13 @@ Setting up Github pages. Shan only.
 ###14: 5-Dec: Project help
 ###15: 12-Dec: Presentations
 
+## Reading List
+### Tufte?
+### d3 books?
+### R books?
+### links and articles
+
+
 ##Ideas
 
 ###One dataset, three ways
