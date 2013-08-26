@@ -1,5 +1,8 @@
+![ghostbusters](http://28.media.tumblr.com/tumblr_lmg4t59VZQ1qzekdio1_500.gif)
+
 This course teaches some of the skills and techniques necessary for displaying statistical information effectively in journalism. Obtaining, interpreting, visualizing and displaying data are essential skills for journalists in the 21st Century. Students will scrutinize techniques used in previously published projects and will also analyze data on their own, evaluating and producing charts and diagrams using a variety of desktop software, web tools and basic programming.
 ## Classes
+
 ###1: 29-Aug: Introductions
 This class will be only 30 mins long, with just Shan. Just introductions, overview of class, etc.
 ###2: 5-Sep: Internet sausage making basics, examples of data journalism
