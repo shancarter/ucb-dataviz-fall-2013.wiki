@@ -14,5 +14,12 @@
 <tr><td>Samuel Copeland Rolens</td><td>Place link here</td></tr>
 <tr><td>Pearly Tan</td><td>Place link here</td></tr>
 <tr><td>Mihir Zaveri</td><td>Place link here</td></tr>
-
+</table>
+<table>
+<tr><td>Talal Nadir Ansari</td><td>Place link here</td></tr>
+<tr><td>Julie Marie Brown</td><td>Place link here</td></tr>
+<tr><td>Zachary Leland St George</td><td>Place link here</td></tr>
+<tr><td>Sara Bernard</td><td>Place link here</td></tr>
+<tr><td>William Edwin Harless</td><td>Place link here</td></tr>
+<tr><td>Tawanda Bonface Kanhema</td><td>Place link here</td></tr>
 </table>
