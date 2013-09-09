@@ -14,7 +14,7 @@
 <tr><td>Sara Bernard</td><td>Place link here</td></tr>
 <tr><td>Sean Marshall Greene</td><td>Place link here</td></tr>
 <tr><td>Stephen Fisher</td><td>Place link here</td></tr>
-<tr><td>Talal Nadir Ansari</td><td>Place link here</td></tr>
+<tr><td>Talal Nadir Ansari</td><td><a href="http://tna2102.github.io/dataviz-home/">github</a></td></tr>
 <tr><td>Tawanda Bonface Kanhema</td><td>Place link here</td></tr>
 <tr><td>Theresa Rene Adams</td><td>Place link here</td></tr>
 <tr><td>William Edwin Harless</td><td>Place link here</td></tr>
