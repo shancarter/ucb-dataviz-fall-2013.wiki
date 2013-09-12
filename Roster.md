@@ -1,6 +1,6 @@
 <table>
 <tr><th>Name</th><th>Github home link</th><th>preferred email</th></tr>
-<tr><td>Aaron Mendelson</td><td><a href=https://github.com/amendelson>github</a></td><td>aaron.a.mendelson@gmail.com>github</td></tr>
+<tr><td>Aaron Mendelson</td><td><a href=https://github.com/amendelson>github</a></td><td>aaron.a.mendelson@gmail.com</td></tr>
 <tr><td>Angela Lyn Hart</td><td>Place link here</td><td>angela.lynn.hart@gmail.com</td></tr>
 <tr><td>Chels Moy</td><td><a href="http://chelsimoy.github.io/dataviz-home/">github</a></td><td>email</td></tr>
 <tr><td>Erik Reyna</td><td><a href="http://erikreyna.github.io/dataviz-home/" target="_blank">http://erikreyna.github.io/dataviz-home/</a></td><td>erik@erikreyna.com</td></tr>
