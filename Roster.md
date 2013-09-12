@@ -7,8 +7,8 @@
 <tr><td>Jessica Naudziunas</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Julie Brown</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Mihir Zaveri</td><td>Place link here</td><td>email</td></tr>
-<tr><td>Nausheen Husain</td><td>https://github.com/nausheenhusain</td><td>nhusain14@gmail.com</td></tr>
-<tr><td>Pearly Tan</td><td>Place link here</td><td>email</td></tr>
+<tr><td>Nausheen Husain</td><td>Place link here</td><td>email</td></tr>
+<tr><td>Pearly Tan</td><td>https://github.com/pearlyt</td><td>pearlyatberkeley@gmail.com</td></tr>
 <tr><td>Rachel Nicole De Leon</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Samantha Masunaga</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Samuel Rolens</td><td>Place link here</td><td>email</td></tr>
