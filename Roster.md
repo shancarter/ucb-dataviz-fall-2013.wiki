@@ -10,7 +10,7 @@
 <tr><td>Pearly Tan</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Rachel Nicole De Leon</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Samantha Masunaga</td><td>Place link here</td><td>email</td></tr>
-<tr><td>Samuel Rolens</td><td>Place link here</td><td>scrolens@gmail.com</td></tr>
+<tr><td>Samuel Rolens</td><td>https://github.com/scrolens</td><td>scrolens@gmail.com</td></tr>
 <tr><td>Sara Bernard</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Sean Greene</td><td><a href="http://github.com/seangreene">sean's github</a></td><td>seangreene89@gmail.com</td></tr>
 <tr><td>Stephen Fisher</td><td>Place link here</td><td>email</td></tr>
