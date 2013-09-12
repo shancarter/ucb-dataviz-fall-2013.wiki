@@ -3,7 +3,7 @@
 <tr><td>Aaron Mendelson</td><td>https://github.com/amendelson</td><td>aaron.a.mendelson@gmail.com</td></tr>
 <tr><td>Angela Lyn Hart</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Chels Moy</td><td><a href="http://chelsimoy.github.io/dataviz-home/">github</a></td><td>email</td></tr>
-<tr><td>Erik Reyna</td><td>Place link here</td><td>email</td></tr>
+<tr><td>Erik Reyna</td><td>https://github.com/erikreyna</td><td>erik@erikreyna.com</td></tr>
 <tr><td>Jessica Naudziunas</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Julie Brown</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Mihir Zaveri</td><td>Place link here</td><td>email</td></tr>
