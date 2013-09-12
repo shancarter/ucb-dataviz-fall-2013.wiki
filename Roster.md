@@ -17,7 +17,7 @@
 <tr><td>Stephen Fisher</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Talal Ansari</td><td><a href="http://tna2102.github.io/dataviz-home/">github</a></td><td>talalansari@gmail.com</td></tr>
 <tr><td>Tawanda Kanhema</td><td><a href="https://github.com/kanhema">Kanhema's Github</a>
-</td><td>kanhema@gmail.com</td></tr><tr><td>Theresa Adams</td><td>Place link here</td><td>email</td></tr>
+</td><td><a href="mailto:kanhema@gmail.com">Email Me</a> </td></tr><tr><td>Theresa Adams</td><td>Place link here</td><td>email</td></tr>
 <tr><td>William Harless</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Yousur Alhlou</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Zachary St George</td><td>Place link here</td><td>email</td></tr>
