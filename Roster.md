@@ -21,5 +21,5 @@
 <tr><td>William Harless</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Yousur Alhlou</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Zachary St George</td><td>Place link here</td><td>email</td></tr>
-<tr><td>Jessica Hamel</td><td>Place link here</td><td>jessihamel@gmail.com</td></tr>
+<tr><td>Jessica Hamel</td><td>https://github.com/jessihamel/dataviz-home</td><td>jessihamel@gmail.com</td></tr>
 </table>
