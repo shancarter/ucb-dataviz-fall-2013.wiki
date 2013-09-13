@@ -9,7 +9,7 @@
 <tr><td>Mihir Zaveri</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Nausheen Husain</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Pearly Tan</td><td>Place link here</td><td>email</td></tr>
-<tr><td>Rachel Nicole de Leon</td><td>Place link here</td><td>email</td></tr>
+<tr><td>Rachel Nicole de Leon</td><td>http://raedeleon.github.io/dataviz-r/</td><td>racheld.deleon@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Sam Rolens</td><td><a href="https://github.com/scrolens">my github</a></td><td>scrolens@gmail.com</td></tr>
 <tr><td>Sara Bernard</td><td>Place link here</td><td>email</td></tr>
