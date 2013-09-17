@@ -4,7 +4,7 @@
 <tr><td>Angela Lyn Hart</td><td>https://github.com/angelahart</td><td>angela.lynn.hart@gmail.com</td></tr>
 <tr><td>Chelsi Moy</td><td><a href="http://chelsimoy.github.io/dataviz-home/">github</a></td><td>chelsimoy@gmail.com</td></tr>
 <tr><td>Erik Reyna</td><td><a href="http://erikreyna.github.io/dataviz-home/" target="_blank">http://erikreyna.github.io/dataviz-home/</a></td><td><a href="mailto:erik@erikreyna.com">erik@erikreyna.com</a></td></tr>
-<tr><td>Jessica Naudziunas</td><td>Place link here</td><td>email</td></tr>
+<tr><td>Jessica Naudziunas</td><td>Place link here</td><td>jnaudziunas@gmail.com</td></tr>
 <tr><td>Julie Brown</td><td>http://juliemariebrown.github.io/dataviz-home/</td><td>juliemariebrown@gmail.com</td></tr>
 <tr><td>Mihir Zaveri</td><td>https://github.com/mihirzaveri</td><td>mihir.a.zaveri@gmail.com</td></tr>
 <tr><td>Nausheen Husain</td><td>Place link here</td><td>email</td></tr>
