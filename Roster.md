@@ -12,14 +12,17 @@
 <tr><td>Rachel Nicole de Leon</td><td><a href="http://raedeleon.github.io/dataviz-r/">http://raedeleon.github.io/dataviz-r/</a></td><td>racheld.deleon@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td><a href="https://github.com/smasunaga">https://github.com/smasunaga</a></td><td>smasunaga@berkeley.edu</td></tr>
 <tr><td>Sam Rolens</td><td><a href="https://github.com/scrolens">https://github.com/scrolens</a></td><td>scrolens@gmail.com</td></tr>
-<tr><td>Sara Bernard</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td>seangreene89@gmail.com</td></tr>
 <tr><td>Stephen Fisher</td><td><a href="https://github.com/stevelfisher">https://github.com/stevelfisher</a></td><td>stevelfisher@gmail.com</td></tr>
 <tr><td>Talal Ansari</td><td><a href="http://tna2102.github.io/bar-chart/">http://tna2102.github.io/bar-chart/</a></td><td>talalansari@gmail.com</td></tr>
-<tr><td>Tawanda Kanhema</td><td><a href="https://github.com/kanhema">https://github.com/kanhema</a>
-</td><td>kanhema@gmail.com</td></tr><tr><td>Theresa Adams</td><td><a href="https://github.com/Adamstrd">https://github.com/Adamstrd</a></td><td>trdadams@gmail.com</td></tr>
+<tr><td>Tawanda Kanhema</td><td><a href="https://github.com/kanhema">https://github.com/kanhema</a></td><td>kanhema@gmail.com</td></tr><tr><td>Theresa Adams</td><td><a href="https://github.com/Adamstrd">https://github.com/Adamstrd</a></td><td>trdadams@gmail.com</td></tr>
+<tr><td>Jessica Hamel</td><td><a href="http://github.com/jessihamel/dataviz-home">http://github.com/jessihamel/dataviz-home</a></td><td>jessihamel@gmail.com</td></tr>
+</table>
+
+##Missing
+<table>
+<tr><td>Sara Bernard</td><td>Place link here</td><td>email</td></tr>
 <tr><td>William Harless</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Yousur Alhlou</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Zachary St George</td><td>Place link here</td><td>email</td></tr>
-<tr><td>Jessica Hamel</td><td><a href="http://github.com/jessihamel/dataviz-home">http://github.com/jessihamel/dataviz-home</td><td>jessihamel@gmail.com</td></tr>
 </table>
