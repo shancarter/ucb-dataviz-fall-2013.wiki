@@ -11,7 +11,7 @@
 <tr><td>Pearly Tan</td><td><a href="https://github.com/pearlyt">https://github.com/pearlyt</a></td><td>pearlyatberkeley@gmail.com</td></tr>
 <tr><td>Rachel Nicole de Leon</td><td><a href="http://raedeleon.github.io/dataviz-r/">http://raedeleon.github.io/dataviz-r/</a></td><td>racheld.deleon@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td><a href="https://github.com/smasunaga">https://github.com/smasunaga</a></td><td>smasunaga@berkeley.edu</td></tr>
-<tr><td>Sam Rolens</td><td><a href="https://github.com/scrolens">my github</a></td><td>scrolens@gmail.com</td></tr>
+<tr><td>Sam Rolens</td><td><a href="https://github.com/scrolens">https://github.com/scrolens</a></td><td>scrolens@gmail.com</td></tr>
 <tr><td>Sara Bernard</td><td>Place link here</td><td>email</td></tr>
 <tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td>seangreene89@gmail.com</td></tr>
 <tr><td>Stephen Fisher</td><td><a href="https://github.com/stevelfisher">https://github.com/stevelfisher</a></td><td>stevelfisher@gmail.com</td></tr>
