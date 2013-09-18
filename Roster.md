@@ -7,7 +7,7 @@
 <tr><td>Jessica Naudziunas</td><td>http://jessicanaudziunas.github.io/dataviz-home/</td><td>jnaudziunas@gmail.com</td></tr>
 <tr><td>Julie Brown</td><td>http://juliemariebrown.github.io/dataviz-home/</td><td>juliemariebrown@gmail.com</td></tr>
 <tr><td>Mihir Zaveri</td><td>http://mihirzaveri.github.io/dataviz-home/</td><td>mihir.a.zaveri@gmail.com</td></tr>
-<tr><td>Nausheen Husain</td><td>Place link here</td><td>email</td></tr>
+<tr><td>Nausheen Husain</td><td>https://github.com/nausheenhusain/bar_chart</td><td>nhusain14@gmail.com</td></tr>
 <tr><td>Pearly Tan</td><td>https://github.com/pearlyt</td><td>pearlyatberkeley@gmail.com</td></tr>
 <tr><td>Rachel Nicole de Leon</td><td>http://raedeleon.github.io/dataviz-r/</td><td>racheld.deleon@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td>https://github.com/smasunaga</td><td>smasunaga@berkeley.edu</td></tr>
