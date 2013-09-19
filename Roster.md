@@ -7,7 +7,7 @@
 <tr><td>Jessica Naudziunas</td><td><a href="http://jessicanaudziunas.github.io/dataviz-home/">http://jessicanaudziunas.github.io/dataviz-home/</a></td><td><a href="mailto:jnaudziunas@gmail.com">jnaudziunas@gmail.com</a></td></tr>
 <tr><td>Julie Brown</td><td><a href="http://juliemariebrown.github.io/dataviz-home/">http://juliemariebrown.github.io/dataviz-home/</a></td><td>juliemariebrown@gmail.com</td></tr>
 <tr><td>Mihir Zaveri</td><td><a href="http://mihirzaveri.github.io/dataviz-home/">http://mihirzaveri.github.io/dataviz-home/</a></td><td>mihir.a.zaveri@gmail.com</td></tr>
-<tr><td>Nausheen Husain</td><td><a href="https://github.com/nausheenhusain/dataviz-home/">https://github.com/nausheenhusain/dataviz-home/</a></td><td>nhusain14@gmail.com</td></tr>
+<tr><td>Nausheen Husain</td><td><a href="http://nausheenhusain.github.io/dataviz-home/">http://nausheenhusain.github.io/dataviz-home/</a></td><td>nhusain14@gmail.com</td></tr>
 <tr><td>Pearly Tan</td><td><a href="http://pearlyt.github.io/dataviz-home/">http://pearlyt.github.io/dataviz-home/</a></td><td>pearlyatberkeley@gmail.com</td></tr>
 <tr><td>Rachel Nicole de Leon</td><td><a href="http://raedeleon.github.io/dataviz-home/">http://raedeleon.github.io/dataviz-home/</a></td><td>racheld.deleon@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td><a href="http://smasunaga.github.io/dataviz-home/">http://smasunaga.github.io/dataviz-home/</a></td><td>smasunaga@berkeley.edu</td></tr>
