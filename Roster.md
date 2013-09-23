@@ -18,7 +18,8 @@
 <tr><td>Tawanda Kanhema</td><td><a href="http://kanhema.github.io/dataviz-home/">http://kanhema.github.io/dataviz-home/</a></td><td>kanhema@gmail.com</td></tr><tr><td>Theresa Adams</td><td><a href="http://adamstrd.github.io/dataviz-home/">http://adamstrd.github.io/dataviz-home</a></td><td>trdadams@gmail.com</td></tr>
 <tr><td>Jessica Hamel</td><td><a href="http://jessihamel.github.io/dataviz-home">http://jessihamel.github.io/dataviz-home</a></td><td>jessihamel@gmail.com</td></tr>
 </table>
-
+<tr><td>Tawanda Kanhema</td><td><a href="http://tawandakanhema.github.io/dataviz-home">http://tawandahanhema.github.io/dataviz-home</a></td><td></td></tr>
+</table>
 ##Missing
 <table>
 <tr><td>Sara Bernard</td><td>Place link here</td><td>email</td></tr>
