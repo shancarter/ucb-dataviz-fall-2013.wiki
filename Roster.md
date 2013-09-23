@@ -14,7 +14,7 @@
 <tr><td>Sam Rolens</td><td><a href="http://scrolens.github.io/dataviz-home/">http://scrolens.github.io/dataviz-home/</a></td><td>scrolens@gmail.com</td></tr>
 <tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td>seangreene89@gmail.com</td></tr>
 <tr><td>Stephen Fisher</td><td><a href="http://stevelfisher.github.io/dataviz-home/">http://stevelfisher.github.io/dataviz-home/</a></td><td>stevelfisher@gmail.com</td></tr>
-<tr><td>Talal Ansari</td><td><a href="http://tna2102.github.io/bar-chart//">http://tna2102.github.io/dataviz-home/</a></td><td>talalansari@gmail.com</td></tr>
+<tr><td>Talal Ansari</td><td><a href="http://tna2102.github.io/dataviz-home/</a></td><td>talalansari@gmail.com</td></tr>
 <tr><td>Tawanda Kanhema</td><td><a href="http://kanhema.github.io/dataviz-home/">http://kanhema.github.io/dataviz-home/</a></td><td>kanhema@gmail.com</td></tr><tr><td>Theresa Adams</td><td><a href="http://adamstrd.github.io/dataviz-home/">http://adamstrd.github.io/dataviz-home</a></td><td>trdadams@gmail.com</td></tr>
 <tr><td>Jessica Hamel</td><td><a href="http://jessihamel.github.io/dataviz-home">http://jessihamel.github.io/dataviz-home</a></td><td>jessihamel@gmail.com</td></tr>
 </table>
