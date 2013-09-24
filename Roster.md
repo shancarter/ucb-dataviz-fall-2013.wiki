@@ -9,7 +9,6 @@
 <tr><td>Mihir Zaveri</td><td><a href="http://mihirzaveri.github.io/dataviz-home/">http://mihirzaveri.github.io/dataviz-home/</a></td><td>mihir.a.zaveri@gmail.com</td></tr>
 <tr><td>Nausheen Husain</td><td><a href="http://nausheenhusain.github.io/dataviz-home/">http://nausheenhusain.github.io/dataviz-home/</a></td><td>nhusain14@gmail.com</td></tr>
 <tr><td>Pearly Tan</td><td><a href="http://pearlyt.github.io/dataviz-home/">http://pearlyt.github.io/dataviz-home/</a></td><td>pearlyatberkeley@gmail.com</td></tr>
-<tr><td>Rachel Nicole de Leon</td><td><a href="http://raedeleon.github.io/dataviz-home/">http://raedeleon.github.io/dataviz-home/</a></td><td>racheld.deleon@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td><a href="http://smasunaga.github.io/dataviz-home/">http://smasunaga.github.io/dataviz-home/</a></td><td>smasunaga@berkeley.edu</td></tr>
 <tr><td>Sam Rolens</td><td><a href="http://scrolens.github.io/dataviz-home/">http://scrolens.github.io/dataviz-home/</a></td><td>scrolens@gmail.com</td></tr>
 <tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td>seangreene89@gmail.com</td></tr>
