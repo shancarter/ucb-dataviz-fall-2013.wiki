@@ -10,7 +10,7 @@
 <tr><td>Nausheen Husain</td><td><a href="http://nausheenhusain.github.io/dataviz-home/">http://nausheenhusain.github.io/dataviz-home/</a></td><td>nhusain14@gmail.com</td></tr>
 <tr><td>Pearly Tan</td><td><a href="http://pearlyt.github.io/dataviz-home/">http://pearlyt.github.io/dataviz-home/</a></td><td>pearlyatberkeley@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td><a href="http://smasunaga.github.io/dataviz-home/">http://smasunaga.github.io/dataviz-home/</a></td><td>smasunaga@berkeley.edu</td></tr>
-<tr><td>Sam Rolens</td><td><a href="http://scrolens.github.io/dataviz-home/">http://scrolens.github.io/dataviz-home/</a></td><td>scrolens@gmail.com</td></tr>
+<tr><td>Sam Rolens</td><td><a href="http://scrolens.github.io/dataviz-home/">http://scrolens.github.io/dataviz-home/</a></td><td><a href="mailto:scrolens@gmail.com">scrolens@gmail.com</a></td></tr>
 <tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td>seangreene89@gmail.com</td></tr>
 <tr><td>Stephen Fisher</td><td><a href="http://stevelfisher.github.io/dataviz-fall-2013/">http://stevelfisher.github.io/dataviz-home/</a></td><td>stevelfisher@gmail.com</td></tr>
 <tr><td>Tawanda Kanhema</td><td><a href="http://kanhema.github.io/dataviz-home/">http://kanhema.github.io/dataviz-home/</a></td><td>kanhema@gmail.com</td></tr><tr><td>Theresa Adams</td><td><a href="http://adamstrd.github.io/dataviz-home/">http://adamstrd.github.io/dataviz-home</a></td><td>trdadams@gmail.com</td></tr>
