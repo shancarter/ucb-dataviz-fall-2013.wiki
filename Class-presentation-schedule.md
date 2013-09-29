@@ -15,7 +15,7 @@ Oct. 17
 Sam Masunaga and Nausheen
 
 Oct. 24
-???
+Chelsi Moy
 
 Oct. 31
 ???
