@@ -18,7 +18,7 @@ Oct. 24
 Chelsi Moy
 
 Oct. 31
-???
+Angela Hart & Pearly Tan
 
 Nov. 7
 ???
