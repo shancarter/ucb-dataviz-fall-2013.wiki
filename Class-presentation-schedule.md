@@ -9,7 +9,7 @@ Oct. 3
 ???
 
 Oct. 10
-???
+Angela Hart & Pearly Tan
 
 Oct. 17
 Sam Masunaga and Nausheen
@@ -18,11 +18,9 @@ Oct. 24
 Chelsi Moy
 
 Oct. 31
-Angela Hart & Pearly Tan
 
 Nov. 7
 ???
 
 Nov. 14
 ???
-
