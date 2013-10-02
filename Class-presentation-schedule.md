@@ -18,6 +18,7 @@ Oct. 24
 Chelsi Moy
 
 Oct. 31
+Erik Reyna
 
 Nov. 7
 ???
