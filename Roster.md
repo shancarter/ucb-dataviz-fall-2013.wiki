@@ -17,10 +17,3 @@
 <tr><td>Jessica Hamel</td><td><a href="http://jessihamel.github.io/dataviz-home">http://jessihamel.github.io/dataviz-home</a></td><td>jessihamel@gmail.com</td></tr>
 <tr><td>Tawanda Kanhema</td><td><a href="http://tawandakanhema.github.io/dataviz-home">http://tawandahanhema.github.io/dataviz-home</a></td><td></td></tr>
 </table>
-##Missing
-<table>
-<tr><td>Sara Bernard</td><td>Place link here</td><td>email</td></tr>
-<tr><td>William Harless</td><td>Place link here</td><td>email</td></tr>
-<tr><td>Yousur Alhlou</td><td>Place link here</td><td>email</td></tr>
-<tr><td>Zachary St George</td><td>Place link here</td><td>email</td></tr>
-</table>
