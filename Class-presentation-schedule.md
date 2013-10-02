@@ -1,3 +1,8 @@
+Sam Rolens
+Sean Greene
+Stephen Fisher
+Tawanda Kanhema
+
 The list of who is critiquing when. In pairs, please.
 
 Sept. 19
