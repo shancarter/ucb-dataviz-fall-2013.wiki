@@ -16,5 +16,10 @@
 <tr><td>Tawanda Kanhema</td><td><a href="http://kanhema.github.io/dataviz-home/">http://kanhema.github.io/dataviz-home/</a></td><td><a href="mailto:erik@erikreyna.com">kanhema@gmail.com</a></td></tr>
 <tr><td>Jessica Hamel</td><td><a href="http://jessihamel.github.io/dataviz-home">http://jessihamel.github.io/dataviz-home</a></td><td>jessihamel@gmail.com</td></tr>
 <tr><td>Tawanda Kanhema</td><td><a href="http://tawandakanhema.github.io/dataviz-home">http://tawandahanhema.github.io/dataviz-home</a></td><td></td></tr>
-<tr><td>Diego Barido</td><td><a href="http://diegoleonbarido.github.io/dataviz-home/</a></td><td>diego.leon@berkeley.edu</td></tr>
+
+<tr>
+<td>Diego Barido</td>
+<td><a href="http://diegoleonbarido.github.io/dataviz-home/</a></td>
+<td>diego.leon@berkeley.edu</td>
+</tr>
 </table>
