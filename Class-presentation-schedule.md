@@ -12,7 +12,7 @@ Sept. 26
 Julie and Jess H. talking about [these maps](http://flowingdata.com/2013/09/25/the-most-unisex-names-in-us-history/).
 
 Oct. 3
-???
+Diego
 
 Oct. 10
 Angela Hart & Pearly Tan
