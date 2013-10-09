@@ -2,4 +2,4 @@ This is an open list of general things you don't get or would like us to go over
 
 - How do you "undo" in R? ([Answered!](http://shancarter.github.io/ucb-dataviz-fall-2013/misc/faq.html))
 
-- When you hover over the counties in the svg, the stroke doesn't really show up clean on hover. Is that an indexing issue with the paths or something?
+- When you hover over the counties in the svg, the stroke doesn't really show up as clean as one would like. Is that an indexing issue with the paths or something? - Erik
