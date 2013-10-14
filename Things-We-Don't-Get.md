@@ -5,3 +5,9 @@ This is an open list of general things you don't get or would like us to go over
 
 2. When you hover over the counties in the svg, the stroke doesn't really show up as clean as one would like. Is that an indexing issue with the paths or something? - Erik 
   ([Answered!](http://shancarter.github.io/ucb-dataviz-fall-2013/misc/faq.html#bring-to-front))
+
+3. How do I know which is the best format for my data in d3, i.e. whether to use a .csv,.tsv, json, etc.? Are there instances in which multiple formats can work? 
+
+4. What's the difference between d3.select and d3.selectAll in d3? 
+
+5. I've seen both .append("path") and .append("line") used to make a simple line chart in d3 -- is there a difference? 
