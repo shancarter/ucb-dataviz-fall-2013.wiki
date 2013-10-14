@@ -10,4 +10,4 @@ This is an open list of general things you don't get or would like us to go over
 
 4. What's the difference between d3.select and d3.selectAll in d3? 
 
-5. I've seen both .append("path") and .append("line") used to make a simple line chart in d3 -- is there a difference? 
+5. I've seen both .append("path") and .append("line") used to make a simple line chart in d3, do they do the same thing? 
