@@ -11,3 +11,5 @@ This is an open list of general things you don't get or would like us to go over
 4. What's the difference between d3.select and d3.selectAll? Are there examples of when to use them correctly? 
 
 5. I've seen both .append("path") and .append("line") used to make a simple line chart in d3, do they do the same thing? 
+
+6. How do I add an automated 'legend' for a map? Where is the legend?
