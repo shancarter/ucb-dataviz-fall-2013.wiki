@@ -13,3 +13,5 @@ This is an open list of general things you don't get or would like us to go over
 5. I've seen both .append("path") and .append("line") used to make a simple line chart in d3, do they do the same thing? 
 
 6. How do I add an automated 'legend' for a map? Where is the legend?
+
+7. I've managed to make a legend ... but I want to get different gradients of red that can go in that legend? Where can I find the code for those different colors?
