@@ -10,3 +10,4 @@ Aaron Mendelson: http://amendelson.github.io/Final-Project/
 <br />Steve Fisher: http://stevelfisher.github.io/final-project/
 <br/><a href="http://erikreyna.github.io/dataviz-final">Erik Reyna - Peyton Manning</a>
 <br /> Nausheen Husain: http://nausheenhusain.github.io/final.project 
+<br/><a href="http://diegoleonbarido.github.io/Oil/">Diego - Oil</a>
