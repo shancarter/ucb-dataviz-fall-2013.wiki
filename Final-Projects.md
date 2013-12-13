@@ -11,3 +11,4 @@ Aaron Mendelson: http://amendelson.github.io/Final-Project/
 <br/><a href="http://erikreyna.github.io/dataviz-final">Erik Reyna - Peyton Manning</a>
 <br /> Nausheen Husain: http://nausheenhusain.github.io/final.project 
 <br/><a href="http://diegoleonbarido.github.io/Oil/">Diego - Oil</a>
+<br/><a href="http://digitalnewslab.org/lab/dataviz/">Pearly - New York Philharmonic</a>
