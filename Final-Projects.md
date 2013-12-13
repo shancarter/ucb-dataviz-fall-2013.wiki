@@ -5,7 +5,7 @@ Aaron Mendelson: http://amendelson.github.io/Final-Project/
 <br />Mihir Zaveri: http://mihirzaveri.github.io/final-project/
 <br />Angela Hart: http://angelahart.github.io/insured-uninsured/
 <br />Chelsi Moy: http://chelsimoy.github.io/bike-crash/
-<br />Tawanda Kanhema :
+<br /> <a href="http://hiddenempires.org/tenure.html">Tawanda Kanhema</a>
 <br />Jessi Hamel: http://jessihamel.github.io/speed-skating/
 <br />Steve Fisher: http://stevelfisher.github.io/final-project/
 <br/><a href="http://erikreyna.github.io/dataviz-final">Erik Reyna - Peyton Manning</a>
