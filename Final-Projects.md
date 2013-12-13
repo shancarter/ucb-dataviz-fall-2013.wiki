@@ -7,3 +7,4 @@ Aaron Mendelson: http://amendelson.github.io/Final-Project/
 <br />Chelsi Moy: http://chelsimoy.github.io/bike-crash/
 <br />Tawanda Kanhema :
 <br />Jessi Hamel: http://jessihamel.github.io/speed-skating/
+<br />Steve Fisher: http://stevelfisher.github.io/final-project/
