@@ -13,7 +13,7 @@
 <tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td>seangreene89@gmail.com</td></tr>
 <tr><td>Stephen Fisher</td><td><a href="http://stevelfisher.github.io/maps-intro/">http://stevelfisher.github.io/dataviz-home/</a></td><td>stevelfisher@gmail.com</td></tr>
 
-<tr><td>Jessica Hamel</td><td><a href="http://jessihamel.github.io/dataviz-home">http://jessihamel.github.io/dataviz-home</a></td><td>jessihamel@gmail.com</td></tr>
+<tr><td>Jessica Hamel</td><td><a href="http://jessihamel.github.io/dataviz-home">http://jessihamel.github.io/speed-skating/</td></tr>
 
 <tr><td>Tawanda Kanhema</td><td><a href="http://kanhema.github.io/dataviz-home/">http://kanhema.github.io/dataviz-home/</a></td><td>kanhema@gmail.com</td></tr>
 
