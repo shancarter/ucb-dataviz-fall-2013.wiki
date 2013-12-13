@@ -6,8 +6,7 @@ Aaron Mendelson: http://amendelson.github.io/Final-Project/
 <br />Angela Hart: http://angelahart.github.io/insured-uninsured/
 <br />Chelsi Moy: http://chelsimoy.github.io/bike-crash/
 <br /> <a href="http://hiddenempires.org/tenure.html">Tawanda Kanhema - Presidential Assets and Capital FLight</a> 
-<br /> Github: http://kanhema.github.io/asset-profiles/tenure.html/ 
-<br />Jessi Hamel: http://jessihamel.github.io/speed-skating/
+ <br />Jessi Hamel: http://jessihamel.github.io/speed-skating/
 <br />Steve Fisher: http://stevelfisher.github.io/final-project/
 <br/><a href="http://erikreyna.github.io/dataviz-final">Erik Reyna - Peyton Manning</a>
 <br /> Nausheen Husain: http://nausheenhusain.github.io/final.project 
