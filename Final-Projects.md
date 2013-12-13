@@ -5,3 +5,4 @@ Sam Masunaga: http://smasunaga.github.io/alzheimers-funding/
 <br />Angela Hart: http://angelahart.github.io/insured-uninsured/
 <br />Chelsi Moy: http://chelsimoy.github.io/bike-crash/
 <br />Tawanda Kanhema :
+<br />Jessi Hamel: http://jessihamel.github.io/speed-skating/
