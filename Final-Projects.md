@@ -4,4 +4,4 @@ Sam Masunaga: http://smasunaga.github.io/alzheimers-funding/
 <br />Mihir Zaveri: http://mihirzaveri.github.io/final-project/
 <br />Angela Hart: http://angelahart.github.io/insured-uninsured/
 <br />Chelsi Moy: http://chelsimoy.github.io/bike-crash/
-<br />Tawanda Kanhema : http://hiddenempires.org/tenure.html/
+<br />Tawanda Kanhema :
