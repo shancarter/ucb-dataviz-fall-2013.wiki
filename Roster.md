@@ -10,7 +10,7 @@
 <tr><td>Pearly Tan</td><td><a href="http://pearlyt.github.io/dataviz-home/">http://pearlyt.github.io/dataviz-home/</a></td><td>pearlyatberkeley@gmail.com</td></tr>
 <tr><td>Samantha Masunaga</td><td><a href="http://smasunaga.github.io/dataviz-home/">http://smasunaga.github.io/dataviz-home/</a></td><td>smasunaga@berkeley.edu</td></tr>
 <tr><td>Sam Rolens</td><td><a href="http://scrolens.github.io/dataviz-home/">http://scrolens.github.io/dataviz-home/</a></td><td><a href="mailto:scrolens@gmail.com">scrolens@gmail.com</a></td></tr>
-<tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td>seangreene89@gmail.com</td></tr>
+<tr><td>Sean Greene</td><td><a href="http://seangreene.github.io/dataviz-home">http://seangreene.github.io/dataviz-home</a></td><td></td></tr>
 <tr><td>Stephen Fisher</td><td><a href="http://stevelfisher.github.io/maps-intro/">http://stevelfisher.github.io/dataviz-home/</a></td><td>stevelfisher@gmail.com</td></tr>
 
 <tr><td>Jessica Hamel</td><td><a href="http://jessihamel.github.io/speed-skating/">http://jessihamel.github.io/speed-skating/</td></tr>
